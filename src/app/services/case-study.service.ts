@@ -11,18 +11,9 @@ import { CaseStudy } from "../models/case-study.model";
 export class CaseStudyService {
     private apiUrl = environment.apiUrl + '/case-studies';
 
-    //Right now in local development, your Spring Boot backend runs on your laptop at: http://localhost:8080/api
 
-    //When you deploy your project live to production at videosynthesis.es, your backend will run on a live server URL like: https://api.videosynthesis.es/api
 
-    //If you hardcode 'http://localhost:8080/api' inside your Angular services:
 
-    // You CAN call it /api/case_studies (this is called a relative URL), but in local development:
-
-    // Angular runs on Port 4200 (http://localhost:4200).
-    // Spring Boot runs on Port 8080 (http://localhost:8080).
-    // If Angular makes a relative request to /api/case_studies, the browser sends it to http://localhost:4200/api/case_studies (Port 4200), which doesn't exist!
-    // Using environment.apiUrl + '/case_studies' guarantees the request goes to Port 8080 where Spring Boot is listening.
     constructor(private http: HttpClient) { }
 
     private getAuthHeaders() {

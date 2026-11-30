@@ -46,3 +46,14 @@
     color: red;
     padding-top: 2rem;
 }
+
+.server-stats {
+    margin-top: 2rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--secondary-color);
+    background-color: var(--secondary-soft);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+}

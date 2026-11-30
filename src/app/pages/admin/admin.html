@@ -19,5 +19,13 @@
         }
         <a class="btn btn-primary" [routerLink]="['/admin-case']">Add new case</a>
         <button class="btn btn-secondary" (click)="logout()" style="margin-left: 10px;">Logout</button>
+
+        <div class="server-stats">
+            <h3>Server Status</h3>
+            <p><strong>Health:</strong> {{ serverStatus() }}</p>
+            <p><strong>Memory Used:</strong> {{ memoryUsedMb() }}</p>
+            <p><strong>HTTP Requests:</strong> {{ requestCount() }}</p>
+            <button class="btn btn-secondary" (click)="loadServerStats()">Refresh Stats</button>
+        </div>
     </div>
 </section>
